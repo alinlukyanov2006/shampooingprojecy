@@ -1,0 +1,22 @@
+reader:
+  default_encoding: "utf-8"
+  detect_by_extension: true
+
+  types:
+    txt:
+      type: "text"
+    md:
+      type: "text"
+
+    json:
+      type: "json"
+      join_separator: " "
+
+    csv:
+      type: "csv"
+      delimiter: ","
+      join_separator: " "
+
+    html:
+      type: "html"
+      strip_tags: true
